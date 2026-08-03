@@ -1,0 +1,15 @@
+Welcome to the Changelog!
+This change.log file is written using the jtx
+This file will be for keeping track of jtx's development
+
+Its formatting will go like so:
+Date: (xx-xx-xxxx)
+Title: Example
+Desc: Example Description
+New Feat: Example Feature
+
+Date: (08-03-2026)
+Title: Initial Publishing
+Desc: This is the initial publishing of a simple typewriter called jtx
+This program is a simple typewriting editor. Currently it can only create or erase files. A testing branch has also been created for jtx.
+New Feat: Line Counting
